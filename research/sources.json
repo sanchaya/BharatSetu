@@ -50,5 +50,13 @@
     "status": "reviewed",
     "url": "https://doi.org/10.1111/j.1600-0471.2010.00329.x",
     "review_scope": "Abstract only"
+  },
+  {
+    "id": "ashoka-thapar-edicts",
+    "title": "Romila Thapar, A Translation of the Edicts of Aśoka",
+    "type": "primary inscription in translation",
+    "status": "reviewed",
+    "url": "https://projects.mcah.columbia.edu/indianart/pdf/asoka_thapar.pdf#page=2",
+    "review_scope": "Major Rock Edict II, p. 251"
   }
 ]
