@@ -4,11 +4,13 @@
 
 *Connecting civilizations across time.*
 
+Project initiator: **Omshivaprakash**.
+
 BharatSetu is an open, evidence-based digital historical atlas exploring India's connections to the world through trade, ports, migration, material culture, and overland and maritime networks.
 
 ## Vision
 
-Build an open, multilingual, geospatial knowledge platform that makes the history of India's global connections explorable and traceable to evidence.
+Build a multilingual, geospatial knowledge platform that makes the history of India's global connections explorable and traceable to evidence.
 
 ## Scope
 
@@ -37,7 +39,7 @@ docs/          # Methodology, roadmap, and documentation
 2. **Uncertainty-aware:** Preserve uncertainty in dates, locations, names, attribution, and route geometry.
 3. **Period-specific:** Avoid treating places, polities, or routes from different centuries as contemporaneous.
 4. **No invented precision:** Schematic connections must not be presented as verified voyage tracks or quantitative flows.
-5. **Open and reproducible:** Publish provenance, versioned datasets, clear licensing, and machine-readable formats.
+5. **Open and reproducible:** Publish provenance and versioned datasets; reuse terms remain pending.
 
 ## Roadmap
 
