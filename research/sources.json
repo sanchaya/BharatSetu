@@ -58,5 +58,21 @@
     "status": "reviewed",
     "url": "https://projects.mcah.columbia.edu/indianart/pdf/asoka_thapar.pdf#page=2",
     "review_scope": "Major Rock Edict II, p. 251"
+  },
+  {
+    "id": "mckinnon-2015-barus",
+    "title": "E. Edwards McKinnon, Continuity and Change in South Indian Involvement in Northern Sumatra (2015)",
+    "type": "secondary scholarship",
+    "status": "reviewed",
+    "url": "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/continuity-and-change-in-south-indian-involvement-in-northern-sumatra-the-inferences-of-archaeological-evidence-from-kota-cina-and-lamreh/811D45FD255B8F54DDBDFB701485886E",
+    "review_scope": "Introduction excerpt"
+  },
+  {
+    "id": "barus-inscription-2009",
+    "title": "Ancient and Medieval Tamil and Sanskrit Inscriptions, no. 13: Barus inscription of a Merchant Guild",
+    "type": "primary inscription edition",
+    "status": "reviewed",
+    "url": "https://bookshop.iseas.edu.sg/account/downloads/get/10527#page=15",
+    "review_scope": "p. 285, introductory note and transcription"
   }
 ]
