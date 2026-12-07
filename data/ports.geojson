@@ -1,4 +1,105 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.99,
+          21.7
+        ]
+      },
+      "properties": {
+        "id": "barygaza",
+        "name": "Barygaza (Bharuch)",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "location_uncertainty": "Modern city reference, ancient waterfront uncertain",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§§ 48–49"
+          }
+        ],
+        "review_status": "text reviewed; coordinates not independently verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.21,
+          10.15
+        ]
+      },
+      "properties": {
+        "id": "muziris",
+        "name": "Muziris",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "location_uncertainty": "Approximate regional reference; exact site disputed",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§§ 54–57"
+          }
+        ],
+        "review_status": "text reviewed; coordinates not independently verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.33,
+          14.02
+        ]
+      },
+      "properties": {
+        "id": "cana",
+        "name": "Cana (Qana)",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "location_uncertainty": "Approximate modern archaeological area",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§§ 27"
+          }
+        ],
+        "review_status": "text reviewed; coordinates not independently verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.9,
+          12.5
+        ]
+      },
+      "properties": {
+        "id": "socotra",
+        "name": "Dioscorides (Socotra)",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "location_uncertainty": "Island centroid proxy, not a port location",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§§ 31"
+          }
+        ],
+        "review_status": "text reviewed; coordinates not independently verified"
+      }
+    }
+  ]
 }
