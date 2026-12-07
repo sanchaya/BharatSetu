@@ -1,0 +1,22 @@
+name: Source registry audit
+on:
+  push:
+    paths: ['registry/**', 'scripts/audit_registry.py', 'tests/test_registry.py', '.github/workflows/source-registry.yml']
+  pull_request:
+    paths: ['registry/**', 'scripts/audit_registry.py', 'tests/test_registry.py', '.github/workflows/source-registry.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: registry-audit-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p test_registry.py
+      - run: python3 scripts/audit_registry.py >> "$GITHUB_STEP_SUMMARY"

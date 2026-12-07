@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/",
+      "access": "API",
+      "rights_review": "pending",
+      "enabled": false
+    },
+    {
+      "id": "pleiades",
+      "url": "https://pleiades.stoa.org/",
+      "access": "dataset",
+      "rights_review": "pending",
+      "enabled": false
+    },
+    {
+      "id": "natural-earth",
+      "url": "https://www.naturalearthdata.com/",
+      "access": "dataset",
+      "rights_review": "pending",
+      "enabled": false
+    },
+    {
+      "id": "crossref",
+      "url": "https://api.crossref.org/",
+      "access": "API",
+      "rights_review": "pending",
+      "enabled": false
+    }
+  ]
+}
