@@ -1,0 +1,24 @@
+name: Prepare local geography
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/geography.yml'
+permissions:
+  contents: write
+jobs:
+  geography:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve Natural Earth land
+        run: |
+          mkdir -p data/geography
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_land.geojson -o data/geography/land.geojson
+          python -c 'import json; d=json.load(open("data/geography/land.geojson")); assert d["type"]=="FeatureCollection" and d["features"]'
+      - name: Commit local basemap
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/geography/land.geojson
+          git diff --cached --quiet || (git commit -m 'data: vendor Natural Earth reference land' && git push)
