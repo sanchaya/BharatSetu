@@ -100,6 +100,136 @@
         ],
         "review_status": "text reviewed; coordinates not independently verified"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.5,
+          26
+        ]
+      },
+      "properties": {
+        "id": "meluhha",
+        "name": "Meluhha (Greater Indus region)",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "location_uncertainty": "Regional display anchor, not a port or territorial centroid",
+        "evidence": [
+          {
+            "source_id": "parpola-2022",
+            "locator": "Introduction"
+          }
+        ],
+        "review_status": "Secondary source reviewed; broad period context, not continuous activity",
+        "feature_kind": "region_anchor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.55,
+          26.05
+        ]
+      },
+      "properties": {
+        "id": "dilmun",
+        "name": "Dilmun (Bahrain region)",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "location_uncertainty": "Regional display anchor; historical extent varied",
+        "evidence": [
+          {
+            "source_id": "parpola-2022",
+            "locator": "Introduction"
+          }
+        ],
+        "review_status": "Secondary source reviewed; broad period context, not continuous activity",
+        "feature_kind": "region_anchor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57,
+          23
+        ]
+      },
+      "properties": {
+        "id": "magan",
+        "name": "Magan (Oman region)",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "location_uncertainty": "Regional display anchor; historical extent uncertain",
+        "evidence": [
+          {
+            "source_id": "parpola-2022",
+            "locator": "Introduction"
+          }
+        ],
+        "review_status": "Secondary source reviewed; broad period context, not continuous activity",
+        "feature_kind": "region_anchor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1,
+          30.96
+        ]
+      },
+      "properties": {
+        "id": "ur",
+        "name": "Ur (Mesopotamia)",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "location_uncertainty": "Approximate archaeological site coordinates, independently unverified",
+        "evidence": [
+          {
+            "source_id": "openstax-indus",
+            "locator": "Trade, Writing, and Religion"
+          }
+        ],
+        "review_status": "Secondary source reviewed; broad period context, not continuous activity",
+        "feature_kind": "archaeological_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.25,
+          22.52
+        ]
+      },
+      "properties": {
+        "id": "lothal",
+        "name": "Lothal",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "location_uncertainty": "Approximate site; interpretation of basin as dockyard requires further review",
+        "evidence": [
+          {
+            "source_id": "openstax-indus",
+            "locator": "Section 3.4, urban industrial areas"
+          }
+        ],
+        "review_status": "Secondary source reviewed; broad period context, not continuous activity",
+        "feature_kind": "archaeological_site"
+      }
     }
   ]
 }
