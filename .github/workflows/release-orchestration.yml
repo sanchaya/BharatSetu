@@ -21,11 +21,12 @@ jobs:
     steps:
       - name: Verify explicit approval and checks
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.RELEASE_BOT_TOKEN }}
           REPO: ${{ github.repository }}
         shell: bash
         run: |
           set -euo pipefail
+          if [[ -z "$GH_TOKEN" ]]; then echo "Release credential not configured; no merges performed"; exit 0; fi
           gh api --paginate "repos/$REPO/pulls?state=open&base=main&per_page=100" --jq '.[] | select(.draft == false) | .number' | while read -r number; do
             pr=$(gh api "repos/$REPO/pulls/$number")
             sha=$(jq -r '.head.sha' <<<"$pr")
@@ -35,7 +36,7 @@ jobs:
             [[ $(jq -r '.head.ref' <<<"$pr") == feature/* ]] || continue
             jq -e 'any(.labels[]; .name == "release-ready")' <<<"$pr" >/dev/null || continue
             reviews=$(gh api --paginate --slurp "repos/$REPO/pulls/$number/reviews?per_page=100")
-            jq -e --arg sha "$sha" 'flatten | group_by(.user.login) | map(sort_by(.id) | map(select(.state == "APPROVED" or .state == "CHANGES_REQUESTED" or .state == "DISMISSED")) | last) | any(.[]; .state == "APPROVED" and .commit_id == $sha and (.author_association == "OWNER" or .author_association == "MEMBER"))' <<<"$reviews" >/dev/null || continue
+            jq -e --arg sha "$sha" 'flatten | group_by(.user.login) | map(sort_by(.id) | map(select(.state == "APPROVED" or .state == "CHANGES_REQUESTED" or .state == "DISMISSED")) | last) | (all(.[]; .state != "CHANGES_REQUESTED") and any(.[]; .state == "APPROVED" and .commit_id == $sha and (.author_association == "OWNER" or .author_association == "MEMBER")))' <<<"$reviews" >/dev/null || continue
             checks=$(gh api --paginate --slurp "repos/$REPO/actions/runs?head_sha=$sha&event=pull_request&per_page=100")
             jq -e '[.[].workflow_runs[]] | group_by(.name) | map(max_by(.id)) | . as $runs | (["Atlas browser tests","Visual Atlas browser tests","Validate historical data","Atlas syntax check"] | all(. as $name | any($runs[]; .name == $name and .conclusion == "success"))) and all($runs[]; .conclusion == "success")' <<<"$checks" >/dev/null || continue
             # GitHub enforces branch protection; SHA prevents merging a changed head.
