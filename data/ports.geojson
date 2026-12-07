@@ -230,6 +230,62 @@
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
         "feature_kind": "archaeological_site"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.36,
+          2.044
+        ]
+      },
+      "properties": {
+        "id": "barus-1088",
+        "name": "Barus (Lobu Tua): Tamil merchant guild",
+        "start": 1088,
+        "end": 1088,
+        "confidence": "attested",
+        "location_uncertainty": "Guild presence documented in 1088; approximate village reference, not surveyed inscription location.",
+        "evidence": [
+          {
+            "source_id": "barus-inscription-2009",
+            "locator": "No. 13, p. 285"
+          },
+          {
+            "source_id": "mckinnon-2015-barus",
+            "locator": "Introduction"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78,
+          11
+        ]
+      },
+      "properties": {
+        "id": "south-india-guild-1088",
+        "name": "South Indian merchant network",
+        "start": 1088,
+        "end": 1088,
+        "confidence": "inferred",
+        "location_uncertainty": "Regional display anchor for South Indian merchant affiliation, not a documented departure port.",
+        "evidence": [
+          {
+            "source_id": "barus-inscription-2009",
+            "locator": "No. 13, p. 285"
+          },
+          {
+            "source_id": "mckinnon-2015-barus",
+            "locator": "Introduction"
+          }
+        ]
+      }
     }
   ]
 }
