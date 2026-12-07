@@ -29,6 +29,11 @@
             "source_id": "periplus",
             "locator": "§ 27"
           }
+        ],
+        "themes": [
+          "History",
+          "Trade",
+          "Connectivity"
         ]
       }
     },
@@ -60,6 +65,11 @@
             "source_id": "periplus",
             "locator": "§ 31"
           }
+        ],
+        "themes": [
+          "History",
+          "Trade",
+          "Connectivity"
         ]
       }
     },
@@ -92,7 +102,12 @@
             "locator": "Trade, Writing, and Religion; Indus seals found at Ur"
           }
         ],
-        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+        "relationship_kind": "regional material or commercial contact; direct voyages not established",
+        "themes": [
+          "History",
+          "Trade",
+          "Connectivity"
+        ]
       }
     },
     {
@@ -124,7 +139,12 @@
             "locator": "Abstract; Gulf Type sealing technology"
           }
         ],
-        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+        "relationship_kind": "regional material or commercial contact; direct voyages not established",
+        "themes": [
+          "History",
+          "Trade",
+          "Connectivity"
+        ]
       }
     },
     {
@@ -156,7 +176,12 @@
             "locator": "Introduction; archaeological evidence of Harappan presence in Oman"
           }
         ],
-        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+        "relationship_kind": "regional material or commercial contact; direct voyages not established",
+        "themes": [
+          "History",
+          "Trade",
+          "Connectivity"
+        ]
       }
     }
   ]
