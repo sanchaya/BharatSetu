@@ -1,0 +1,17 @@
+name: Candidate pipeline tests
+on:
+  push:
+    paths: ['pipelines/**', 'schemas/**', 'tests/test_candidates.py', '.github/workflows/candidate-pipeline.yml']
+  pull_request:
+    paths: ['pipelines/**', 'schemas/**', 'tests/test_candidates.py', '.github/workflows/candidate-pipeline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p test_candidates.py
+      - run: python3 -m json.tool schemas/source-candidate.schema.json > /dev/null
