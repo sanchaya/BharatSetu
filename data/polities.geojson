@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79,
+          11
+        ]
+      },
+      "properties": {
+        "id": "chola",
+        "name": "Cholas",
+        "start": -259,
+        "end": -249,
+        "confidence": "attested",
+        "location_uncertainty": "Illustrative regional anchor, not a capital or boundary. Approximate mid-third-century BCE inscription context, not polity lifespan.",
+        "evidence": [
+          {
+            "source_id": "ashoka-thapar-edicts",
+            "locator": "Major Rock Edict II, p. 251"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1,
+          9.9
+        ]
+      },
+      "properties": {
+        "id": "pandya",
+        "name": "Pandyas",
+        "start": -259,
+        "end": -249,
+        "confidence": "attested",
+        "location_uncertainty": "Illustrative regional anchor, not a capital or boundary. Approximate mid-third-century BCE inscription context, not polity lifespan.",
+        "evidence": [
+          {
+            "source_id": "ashoka-thapar-edicts",
+            "locator": "Major Rock Edict II, p. 251"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2,
+          10.5
+        ]
+      },
+      "properties": {
+        "id": "keralaputra",
+        "name": "Keralaputras",
+        "start": -259,
+        "end": -249,
+        "confidence": "attested",
+        "location_uncertainty": "Illustrative regional anchor, not a capital or boundary. Approximate mid-third-century BCE inscription context, not polity lifespan.",
+        "evidence": [
+          {
+            "source_id": "ashoka-thapar-edicts",
+            "locator": "Major Rock Edict II, p. 251"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7,
+          7.8
+        ]
+      },
+      "properties": {
+        "id": "tamraparni",
+        "name": "Tamraparni (Sri Lanka)",
+        "start": -259,
+        "end": -249,
+        "confidence": "attested",
+        "location_uncertainty": "Illustrative regional anchor, not a capital or boundary. Approximate mid-third-century BCE inscription context, not polity lifespan.",
+        "evidence": [
+          {
+            "source_id": "ashoka-thapar-edicts",
+            "locator": "Major Rock Edict II, p. 251"
+          }
+        ]
+      }
+    }
+  ]
+}
