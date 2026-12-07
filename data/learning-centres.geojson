@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.443,
+          25.136
+        ]
+      },
+      "properties": {
+        "id": "nalanda",
+        "name": "Nalanda Mahavihara",
+        "start": 401,
+        "end": 1300,
+        "confidence": "attested",
+        "feature_kind": "learning_centre",
+        "themes": [
+          "History",
+          "Geography",
+          "Culture",
+          "Heritage",
+          "Knowledge"
+        ],
+        "description": "Monastic higher learning and Buddhist scholarship; institutional influence across Asia.",
+        "location_uncertainty": "Approximate site reference; century-scale dates are display bounds, not exact institutional founding or closure dates.",
+        "evidence": [
+          {
+            "source_id": "unesco-nalanda",
+            "locator": "Brief synthesis and criterion (vi)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.83,
+          33.75
+        ]
+      },
+      "properties": {
+        "id": "taxila",
+        "name": "Taxila (Takshashila)",
+        "start": -499,
+        "end": 200,
+        "confidence": "attested",
+        "feature_kind": "learning_centre",
+        "themes": [
+          "History",
+          "Geography",
+          "Culture",
+          "Heritage",
+          "Knowledge"
+        ],
+        "description": "Buddhist learning centre with Persian, Greek and Central Asian cultural influences.",
+        "location_uncertainty": "Approximate site reference; century-scale dates are display bounds, not exact institutional founding or closure dates.",
+        "evidence": [
+          {
+            "source_id": "unesco-taxila",
+            "locator": "Description"
+          }
+        ]
+      }
+    }
+  ]
+}
