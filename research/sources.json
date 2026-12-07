@@ -26,5 +26,29 @@
     "status": "reviewed",
     "url": "https://doi.org/10.1525/california/9780520244306.003.0012",
     "review_scope": "Abstract only"
+  },
+  {
+    "id": "parpola-2022",
+    "title": "Asko Parpola, Indus Civilization, Oxford Bibliographies (2022)",
+    "type": "secondary scholarship",
+    "status": "reviewed",
+    "url": "https://doi.org/10.1093/obo/9780195399318-0249",
+    "review_scope": "Introduction only"
+  },
+  {
+    "id": "openstax-indus",
+    "title": "OpenStax World History, Volume 1, section 3.4",
+    "type": "secondary synthesis",
+    "status": "reviewed",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/3-4-the-indus-valley-civilization",
+    "review_scope": "Trade, Writing, and Religion"
+  },
+  {
+    "id": "laursen-2010",
+    "title": "Steffen Terp Laursen, The westward transmission of Indus Valley sealing technology (2010)",
+    "type": "secondary scholarship",
+    "status": "reviewed",
+    "url": "https://doi.org/10.1111/j.1600-0471.2010.00329.x",
+    "review_scope": "Abstract only"
   }
 ]
