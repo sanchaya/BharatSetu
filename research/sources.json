@@ -1,0 +1,20 @@
+[
+  {
+    "id": "periplus",
+    "title": "Periplus of the Erythraean Sea",
+    "status": "candidate",
+    "type": "primary text"
+  },
+  {
+    "id": "geographia",
+    "title": "Geographia, Claudius Ptolemy",
+    "status": "candidate",
+    "type": "primary text"
+  },
+  {
+    "id": "muziris-papyrus",
+    "title": "Muziris Papyrus",
+    "status": "candidate",
+    "type": "primary document"
+  }
+]
