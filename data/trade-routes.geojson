@@ -62,6 +62,102 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            68.5,
+            26
+          ],
+          [
+            46.1,
+            30.96
+          ]
+        ]
+      },
+      "properties": {
+        "id": "meluhha-ur",
+        "origin_id": "meluhha",
+        "destination_id": "ur",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "geometry_kind": "schematic",
+        "evidence": [
+          {
+            "source_id": "openstax-indus",
+            "locator": "Trade, Writing, and Religion; Indus seals found at Ur"
+          }
+        ],
+        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            68.5,
+            26
+          ],
+          [
+            50.55,
+            26.05
+          ]
+        ]
+      },
+      "properties": {
+        "id": "meluhha-dilmun",
+        "origin_id": "meluhha",
+        "destination_id": "dilmun",
+        "start": -2099,
+        "end": -1999,
+        "confidence": "inferred",
+        "geometry_kind": "schematic",
+        "evidence": [
+          {
+            "source_id": "laursen-2010",
+            "locator": "Abstract; Gulf Type sealing technology"
+          }
+        ],
+        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            68.5,
+            26
+          ],
+          [
+            57,
+            23
+          ]
+        ]
+      },
+      "properties": {
+        "id": "meluhha-magan",
+        "origin_id": "meluhha",
+        "destination_id": "magan",
+        "start": -2599,
+        "end": -1899,
+        "confidence": "inferred",
+        "geometry_kind": "schematic",
+        "evidence": [
+          {
+            "source_id": "parpola-2022",
+            "locator": "Introduction; archaeological evidence of Harappan presence in Oman"
+          }
+        ],
+        "relationship_kind": "regional material or commercial contact; direct voyages not established"
+      }
     }
   ]
 }
