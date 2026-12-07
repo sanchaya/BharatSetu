@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Lothal",
+    "status": "candidate"
+  },
+  {
+    "name": "Bharuch",
+    "status": "candidate"
+  },
+  {
+    "name": "Muziris",
+    "status": "candidate"
+  },
+  {
+    "name": "Arikamedu",
+    "status": "candidate"
+  },
+  {
+    "name": "Poompuhar",
+    "status": "candidate"
+  },
+  {
+    "name": "Nagapattinam",
+    "status": "candidate"
+  },
+  {
+    "name": "Tamralipta",
+    "status": "candidate"
+  },
+  {
+    "name": "Calicut",
+    "status": "candidate"
+  },
+  {
+    "name": "Surat",
+    "status": "candidate"
+  },
+  {
+    "name": "Masulipatnam",
+    "status": "candidate"
+  }
+]
