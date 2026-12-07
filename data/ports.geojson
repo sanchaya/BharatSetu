@@ -23,7 +23,12 @@
             "locator": "§§ 48–49"
           }
         ],
-        "review_status": "text reviewed; coordinates not independently verified"
+        "review_status": "text reviewed; coordinates not independently verified",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -48,7 +53,12 @@
             "locator": "§§ 54–57"
           }
         ],
-        "review_status": "text reviewed; coordinates not independently verified"
+        "review_status": "text reviewed; coordinates not independently verified",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -73,7 +83,12 @@
             "locator": "§§ 27"
           }
         ],
-        "review_status": "text reviewed; coordinates not independently verified"
+        "review_status": "text reviewed; coordinates not independently verified",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -98,7 +113,12 @@
             "locator": "§§ 31"
           }
         ],
-        "review_status": "text reviewed; coordinates not independently verified"
+        "review_status": "text reviewed; coordinates not independently verified",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -124,7 +144,12 @@
           }
         ],
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
-        "feature_kind": "region_anchor"
+        "feature_kind": "region_anchor",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -150,7 +175,12 @@
           }
         ],
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
-        "feature_kind": "region_anchor"
+        "feature_kind": "region_anchor",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -176,7 +206,12 @@
           }
         ],
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
-        "feature_kind": "region_anchor"
+        "feature_kind": "region_anchor",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade"
+        ]
       }
     },
     {
@@ -202,7 +237,13 @@
           }
         ],
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
-        "feature_kind": "archaeological_site"
+        "feature_kind": "archaeological_site",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade",
+          "Heritage"
+        ]
       }
     },
     {
@@ -228,7 +269,13 @@
           }
         ],
         "review_status": "Secondary source reviewed; broad period context, not continuous activity",
-        "feature_kind": "archaeological_site"
+        "feature_kind": "archaeological_site",
+        "themes": [
+          "History",
+          "Geography",
+          "Trade",
+          "Heritage"
+        ]
       }
     },
     {
@@ -256,6 +303,14 @@
             "source_id": "mckinnon-2015-barus",
             "locator": "Introduction"
           }
+        ],
+        "themes": [
+          "History",
+          "Geography",
+          "Trade",
+          "People",
+          "Heritage",
+          "Connectivity"
         ]
       }
     },
@@ -284,6 +339,14 @@
             "source_id": "mckinnon-2015-barus",
             "locator": "Introduction"
           }
+        ],
+        "themes": [
+          "History",
+          "Geography",
+          "Trade",
+          "People",
+          "Heritage",
+          "Connectivity"
         ]
       }
     }
