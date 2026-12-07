@@ -74,5 +74,21 @@
     "status": "reviewed",
     "url": "https://bookshop.iseas.edu.sg/account/downloads/get/10527#page=15",
     "review_scope": "p. 285, introductory note and transcription"
+  },
+  {
+    "id": "unesco-nalanda",
+    "title": "UNESCO World Heritage Centre — Nalanda Mahavihara",
+    "url": "https://whc.unesco.org/en/list/1502",
+    "type": "institutional heritage assessment",
+    "status": "reviewed",
+    "review_scope": "Brief synthesis and criterion vi"
+  },
+  {
+    "id": "unesco-taxila",
+    "title": "UNESCO World Heritage Centre — Taxila",
+    "url": "https://whc.unesco.org/en/list/139/",
+    "type": "institutional heritage assessment",
+    "status": "reviewed",
+    "review_scope": "Description and brief synthesis"
   }
 ]
