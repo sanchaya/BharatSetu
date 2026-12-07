@@ -1,4 +1,67 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.99,
+            21.7
+          ],
+          [
+            48.33,
+            14.02
+          ]
+        ]
+      },
+      "properties": {
+        "id": "barygaza-cana",
+        "origin_id": "barygaza",
+        "destination_id": "cana",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "geometry_kind": "schematic",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§ 27"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.99,
+            21.7
+          ],
+          [
+            53.9,
+            12.5
+          ]
+        ]
+      },
+      "properties": {
+        "id": "barygaza-socotra",
+        "origin_id": "barygaza",
+        "destination_id": "socotra",
+        "start": 1,
+        "end": 100,
+        "confidence": "attested",
+        "geometry_kind": "schematic",
+        "evidence": [
+          {
+            "source_id": "periplus",
+            "locator": "§ 31"
+          }
+        ]
+      }
+    }
+  ]
 }
