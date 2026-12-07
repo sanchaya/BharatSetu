@@ -5,7 +5,7 @@ const files={ports:'ports',routes:'trade-routes',polities:'polities',learning:'l
 const empty=()=>({type:'FeatureCollection',features:[]});
 const colors=['match',['get','confidence'],'attested','#167b62','inferred','#b7791f','disputed','#b33d45','#64748b'];
 try{
- if(!window.maplibregl || !maplibregl.supported()) throw Error('WebGL unavailable');
+ if(!window.maplibregl || typeof maplibregl.Map !== 'function') throw Error('MapLibre unavailable');
  const load=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path+' unavailable');return r.json()};
  const [land,...datasets]=await Promise.all([load('data/geography/land.geojson'),...Object.values(files).map(f=>load('data/'+f+'.geojson'))]);
  const data=Object.fromEntries(Object.keys(files).map((k,i)=>[k,datasets[i]]));
