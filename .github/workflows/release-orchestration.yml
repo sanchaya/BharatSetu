@@ -7,21 +7,21 @@ on:
   schedule:
     - cron: '17 * * * *'
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+  pull-requests: read
   actions: read
   issues: read
 concurrency:
   group: release-orchestration
   cancel-in-progress: false
 jobs:
-  eligible-merge:
+  eligibility-audit:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - name: Verify explicit approval and checks
         env:
-          GH_TOKEN: ${{ secrets.RELEASE_BOT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         shell: bash
         run: |
@@ -40,5 +40,5 @@ jobs:
             checks=$(gh api --paginate --slurp "repos/$REPO/actions/runs?head_sha=$sha&event=pull_request&per_page=100")
             jq -e '[.[].workflow_runs[]] | group_by(.name) | map(max_by(.id)) | . as $runs | (["Atlas browser tests","Visual Atlas browser tests","Validate historical data","Atlas syntax check"] | all(. as $name | any($runs[]; .name == $name and .conclusion == "success"))) and all($runs[]; .conclusion == "success")' <<<"$checks" >/dev/null || continue
             # GitHub enforces branch protection; SHA prevents merging a changed head.
-            gh api --method PUT "repos/$REPO/pulls/$number/merge" -f sha="$sha" -f merge_method=squash
+            echo "Eligible PR #$number at $sha (read-only audit; no merge)"
           done
