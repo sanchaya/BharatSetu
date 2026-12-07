@@ -2,8 +2,10 @@
   {
     "id": "periplus",
     "title": "Periplus of the Erythraean Sea",
-    "status": "candidate",
-    "type": "primary text"
+    "status": "reviewed",
+    "type": "primary text",
+    "url": "https://depts.washington.edu/silkroad/texts/periplus/periplus.html",
+    "review_scope": "Sections 27, 31, 48–49, 54–57; textual evidence only"
   },
   {
     "id": "geographia",
@@ -16,5 +18,13 @@
     "title": "Muziris Papyrus",
     "status": "candidate",
     "type": "primary document"
+  },
+  {
+    "id": "sidebotham-2011",
+    "title": "Steven Sidebotham, Trade in Roman Berenike (2011), pp. 221–258",
+    "type": "secondary scholarship",
+    "status": "reviewed",
+    "url": "https://doi.org/10.1525/california/9780520244306.003.0012",
+    "review_scope": "Abstract only"
   }
 ]
