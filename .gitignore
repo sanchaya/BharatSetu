@@ -1,0 +1,3 @@
+# Local Graphify output (never publish generated code maps)
+graphify-out/
+.graphify/
